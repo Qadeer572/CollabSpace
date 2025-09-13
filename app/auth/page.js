@@ -244,7 +244,7 @@ export default function AuthPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 flex items-center justify-center p-4">
+    <div className="min-h-screen  flex items-center justify-center p-4">
       <div className="w-full max-w-6xl grid lg:grid-cols-2 gap-8 items-center">
         
         {/* Left Side - Branding & Features */}
@@ -298,7 +298,7 @@ export default function AuthPage() {
 
         {/* Right Side - Auth Forms */}
         <div className="w-full max-w-md mx-auto lg:mx-0">
-          <Card className="shadow-xl border-0 bg-white/80 backdrop-blur-sm">
+          <Card className="shadow-xl border-0  backdrop-blur-sm">
             <CardHeader className="space-y-2 text-center pb-6">
               <div className="flex lg:hidden items-center justify-center space-x-3 mb-4">
                 <div className="w-8 h-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
@@ -322,10 +322,10 @@ export default function AuthPage() {
             <CardContent>
               <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
                 <TabsList className="grid w-full grid-cols-2 bg-muted/50">
-                  <TabsTrigger value="login" className="data-[state=active]:bg-white data-[state=active]:shadow-sm">
+                  <TabsTrigger value="login" className="data-[state=active]:shadow-sm">
                     Log In
                   </TabsTrigger>
-                  <TabsTrigger value="signup" className="data-[state=active]:bg-white data-[state=active]:shadow-sm">
+                  <TabsTrigger value="signup" className="data-[state=active]:shadow-sm">
                     Sign Up
                   </TabsTrigger>
                 </TabsList>
